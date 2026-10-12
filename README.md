@@ -1,19 +1,19 @@
-# MorseKit Resources — Free Printable Morse Code Cheat Sheets
+# MorseKit Resources: Free Printable Morse Code Cheat Sheets
 
-Free, printable, one-page **Morse code cheat sheet PDFs in 26 languages**. Each sheet contains the complete A–Z alphabet, numbers 0–9, the most-used punctuation marks, ham-radio prosigns (SOS, CQ, AR, BT, K, KN, SK, R, 73), and ITU timing rules — all on a single A4 page.
+Free, printable, one-page **Morse code cheat sheet PDFs in 26 languages**. Each sheet contains the complete A–Z alphabet, numbers 0–9, the most-used punctuation marks, ham-radio prosigns (SOS, CQ, AR, BT, K, KN, SK, R, 73), and ITU timing rules: all on a single A4 page.
 
-> Created by **[MorseKit](https://morsekit.com)** — a free Morse code translator, audio player, decoder, hidden-message encoder, and 27-language Morse dictionary. The web version is at **[morsekit.com](https://morsekit.com)** and the mobile app is on [iOS](https://apps.apple.com/us/app/morsekit-morse-code-trainer/id6761839923) and [Android](https://play.google.com/store/apps/details?id=app.morsekit.morse.code.translator.cw.trainer).
+> Created by **[MorseKit](https://morsekit.com)**, a free Morse code translator, audio player, decoder, hidden-message encoder, and 27-language Morse dictionary. The web version is at **[morsekit.com](https://morsekit.com)** and the mobile app is on [iOS](https://apps.apple.com/us/app/morsekit-morse-code-trainer/id6761839923) and [Android](https://play.google.com/store/apps/details?id=app.morsekit.morse.code.translator.cw.trainer).
 
 [![Morse Code Cheat Sheet preview (English)](cheat-sheets/morse-code-cheat-sheet-en-preview.png)](cheat-sheets/morse-code-cheat-sheet-en.pdf)
 
 ## What's inside each PDF
 
 - A4 portrait, **one page**, ~170–400 KB depending on script
-- **Real selectable text** (not a flattened image) — searchable, copy-paste friendly, indexable by search engines
+- **Real selectable text** (not a flattened image): searchable, copy-paste friendly, indexable by search engines
 - **Embedded fonts**: Geist Sans + JetBrains Mono for Latin, Noto Sans for CJK / Arabic / Hebrew / Devanagari / Bengali / Thai / Urdu Nastaliq
 - Localized **title, subtitle, section headings, footer copy, punctuation names, and PDF metadata** per language
-- **RTL layouts** for Arabic, Hebrew, and Urdu (Morse codes themselves stay LTR — they are universal)
-- Designed in dark teal (#14b8a6) on clean white — high contrast for printing, easy on the eyes when posted on a wall
+- **RTL layouts** for Arabic, Hebrew, and Urdu (Morse codes themselves stay LTR, since they are universal)
+- Designed in dark teal (#14b8a6) on clean white: high contrast for printing, easy on the eyes when posted on a wall
 
 ## Languages & downloads
 
@@ -59,9 +59,9 @@ Click any preview to download the PDF.
 
 ## How to use
 
-- **Print** on A4 or US Letter — fits one page either way
+- **Print** on A4 or US Letter, fits one page either way
 - **Pin** it to a classroom wall, scout den, or ham-radio shack
-- **Share** the link freely — Pinterest, Reddit, forums, Slack, classroom platforms
+- **Share** the link freely: Pinterest, Reddit, forums, Slack, classroom platforms
 - **Embed** the preview PNG in articles, blog posts, or course material
 
 ## License
@@ -69,11 +69,11 @@ Click any preview to download the PDF.
 Released under [Creative Commons Attribution 4.0 (CC BY 4.0)](LICENSE).
 
 You are free to:
-- **Share** — copy and redistribute in any medium or format
-- **Adapt** — remix, transform, and build upon the material, including commercially
+- **Share**: copy and redistribute in any medium or format
+- **Adapt**: remix, transform, and build upon the material, including commercially
 
 Under the following terms:
-- **Attribution** — give appropriate credit to **MorseKit** with a link to **[morsekit.com](https://morsekit.com)**, indicate if changes were made, and do so in any reasonable manner
+- **Attribution**: give appropriate credit to **MorseKit** with a link to **[morsekit.com](https://morsekit.com)**, indicate if changes were made, and do so in any reasonable manner
 
 The PDFs are designed for personal, classroom, and editorial use. Please don't repackage and resell them as your own product.
 
@@ -81,14 +81,14 @@ The PDFs are designed for personal, classroom, and editorial use. Please don't r
 
 The PDFs are produced from the [morsekit-web](https://github.com/First-Point/morsekit-web) repository using a Playwright + pdf-lib pipeline. Source HTML and translations live at:
 
-- `scripts/generate-cheat-sheet-pdf.mjs` — HTML/CSS template + Playwright PDF render
-- `scripts/cheat-sheet-translations.mjs` — per-language translations (title, subtitle, sections, footer, punctuation names, PDF metadata)
+- `scripts/generate-cheat-sheet-pdf.mjs`: HTML/CSS template + Playwright PDF render
+- `scripts/cheat-sheet-translations.mjs`: per-language translations (title, subtitle, sections, footer, punctuation names, PDF metadata)
 
 Run `pnpm pdf:cheat-sheet` to regenerate all 26 PDFs and previews.
 
 ## More from MorseKit
 
-- 🌐 **[morsekit.com](https://morsekit.com)** — free Morse code translator, audio player, decoder, hidden-message encoder, dictionary
+- 🌐 **[morsekit.com](https://morsekit.com)**: free Morse code translator, audio player, decoder, hidden-message encoder, dictionary
 - 📱 **iOS**: [App Store](https://apps.apple.com/us/app/morsekit-morse-code-trainer/id6761839923)
 - 🤖 **Android**: [Google Play](https://play.google.com/store/apps/details?id=app.morsekit.morse.code.translator.cw.trainer)
 - 📖 [Morse Code Alphabet](https://morsekit.com/en/morse-code-alphabet) · [Translator](https://morsekit.com/en/morse-code-translator) · [Audio Generator](https://morsekit.com/en/morse-code-audio-generator) · [Academy](https://morsekit.com/en/academy) · [27-language Dictionary](https://morsekit.com/en/morse-code)

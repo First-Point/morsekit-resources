@@ -89,6 +89,7 @@ Run `pnpm pdf:cheat-sheet` to regenerate all 26 PDFs and previews.
 ## More from MorseKit
 
 - 🌐 **[morsekit.com](https://morsekit.com)**: free Morse code translator, audio player, decoder, hidden-message encoder, dictionary
+- 📘 **[morsekit-app](https://github.com/First-Point/morsekit-app)**: product documentation for the MorseKit mobile app
 - 📱 **iOS**: [App Store](https://apps.apple.com/us/app/morsekit-morse-code-trainer/id6761839923)
 - 🤖 **Android**: [Google Play](https://play.google.com/store/apps/details?id=app.morsekit.morse.code.translator.cw.trainer)
 - 📖 [Morse Code Alphabet](https://morsekit.com/en/morse-code-alphabet) · [Translator](https://morsekit.com/en/morse-code-translator) · [Audio Generator](https://morsekit.com/en/morse-code-audio-generator) · [Academy](https://morsekit.com/en/academy) · [27-language Dictionary](https://morsekit.com/en/morse-code)

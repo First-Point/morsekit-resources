@@ -77,15 +77,6 @@ Under the following terms:
 
 The PDFs are designed for personal, classroom, and editorial use. Please don't repackage and resell them as your own product.
 
-## How these are generated
-
-The PDFs are produced from the [morsekit-web](https://github.com/First-Point/morsekit-web) repository using a Playwright + pdf-lib pipeline. Source HTML and translations live at:
-
-- `scripts/generate-cheat-sheet-pdf.mjs`: HTML/CSS template + Playwright PDF render
-- `scripts/cheat-sheet-translations.mjs`: per-language translations (title, subtitle, sections, footer, punctuation names, PDF metadata)
-
-Run `pnpm pdf:cheat-sheet` to regenerate all 26 PDFs and previews.
-
 ## More from MorseKit
 
 - 🌐 **[morsekit.com](https://morsekit.com)**: free Morse code translator, audio player, decoder, hidden-message encoder, dictionary
